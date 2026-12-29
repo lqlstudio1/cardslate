@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CardSlate — Offline FSRS-5 Flashcards</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #f6f5f0; --surface: #ffffff; --text: #1c2328; --muted: #5b6872; --border: rgba(28, 35, 40, 0.12); --accent: #1b5873; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #0f1316; --surface: #171c20; --text: #e9eef2; --muted: #98a6b2; --border: rgba(233, 238, 242, 0.12); --accent: #64b5d6; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 40px 20px 64px; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    main { max-width: 720px; margin: 0 auto; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 36px 32px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 18px; margin-bottom: 28px; border-bottom: 1px solid var(--border); }
+    .brand { font-size: 16px; font-weight: 600; color: var(--text); text-decoration: none; }
+    nav { display: flex; gap: 18px; font-size: 14px; }
+    nav a { color: var(--muted); text-decoration: none; }
+    nav a:hover { color: var(--accent); }
+    h1 { margin: 0 0 10px; font-size: 30px; font-weight: 600; letter-spacing: -0.02em; }
+    .lead { margin: 0 0 28px; font-size: 16px; color: var(--muted); }
+    ul { margin: 8px 0 24px; padding-left: 20px; }
+    li { margin-bottom: 8px; font-size: 15px; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+    .btn { display: inline-block; padding: 10px 18px; border-radius: 10px; border: 1px solid var(--border); color: var(--accent); text-decoration: none; font-size: 15px; font-weight: 500; }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+    @media (prefers-color-scheme: dark) { .btn.primary { color: #0f1316; } }
+    footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a class="brand" href="index.html">CardSlate</a>
+      <nav>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </header>
+    <h1>CardSlate</h1>
+    <p class="lead">A calm, compact, offline-first FSRS-5 spaced repetition flashcard app for iPhone and iPad.</p>
+    <ul>
+      <li>Full 19-parameter offline FSRS-5 scheduling with per-deck retention and daily caps</li>
+      <li>Generic <code>.apkg</code> (zstd &amp; classic SQLite), <code>CSV</code>, <code>TSV</code>, and <code>Markdown</code> import/export</li>
+      <li>Instant full-text search, 400 ms Bluetooth audio lead-in, and Lock Screen/Home Screen widgets</li>
+      <li>On-device note, PDF, and Vision OCR card creation with verbatim source excerpts</li>
+      <li>Portable <code>.zip</code> media backups and optional private iCloud sync — zero accounts, zero subscriptions</li>
+    </ul>
+    <div class="links">
+      <a class="btn primary" href="support.html">Support &amp; FAQ</a>
+      <a class="btn" href="privacy.html">Privacy Policy</a>
+    </div>
+    <footer>Developer: li fang &middot; Contact: <a href="mailto:lql_studio@126.com">lql_studio@126.com</a></footer>
+  </main>
+</body>
+</html>
