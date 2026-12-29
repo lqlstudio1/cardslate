@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CardSlate Support</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #f6f5f0; --surface: #ffffff; --text: #1c2328; --muted: #5b6872; --border: rgba(28, 35, 40, 0.12); --accent: #1b5873; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #0f1316; --surface: #171c20; --text: #e9eef2; --muted: #98a6b2; --border: rgba(233, 238, 242, 0.12); --accent: #64b5d6; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 40px 20px 64px; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    main { max-width: 720px; margin: 0 auto; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 36px 32px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 18px; margin-bottom: 24px; border-bottom: 1px solid var(--border); }
+    .brand { font-size: 16px; font-weight: 600; color: var(--text); text-decoration: none; }
+    nav { display: flex; gap: 18px; font-size: 14px; }
+    nav a { color: var(--muted); text-decoration: none; }
+    nav a:hover { color: var(--accent); }
+    h1 { margin: 0 0 8px; font-size: 28px; font-weight: 600; letter-spacing: -0.02em; }
+    .meta { margin: 0 0 28px; font-size: 14px; color: var(--muted); }
+    h2 { margin: 26px 0 8px; font-size: 17px; font-weight: 600; color: var(--text); }
+    p, li { font-size: 15px; color: var(--text); }
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; padding: 1px 5px; border-radius: 5px; background: rgba(127, 127, 127, 0.12); }
+    footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a class="brand" href="index.html">CardSlate</a>
+      <nav>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </header>
+    <h1>CardSlate Support</h1>
+    <p class="meta">Email: <a href="mailto:lql_studio@126.com">lql_studio@126.com</a> &middot; Offline-first FSRS-5 Flashcards</p>
+    <p>Need help with importing decks, backups, audio playback, iCloud sync, or purchases? Reach out anytime at <a href="mailto:lql_studio@126.com">lql_studio@126.com</a> and include your iOS version and CardSlate build number if reporting a bug.</p>
+    <h2>Importing Decks (<code>.apkg</code>, <code>CSV</code>, <code>TSV</code>, <code>Markdown</code>)</h2>
+    <p>Open the overflow menu (<code>⋯</code>) on Decks Home and choose <strong>Import (.apkg, CSV, MD)</strong>. CardSlate supports both modern zstd-compressed SQLite and classic uncompressed SQLite <code>.apkg</code> packages, selective subdeck picking, optional scheduling progress preservation, images, and audio.</p>
+    <h2>Portable Backups &amp; Restore</h2>
+    <p>Go to <strong>Settings &amp; backups</strong> to create a timestamped <code>.zip</code> archive containing all decks, cards, FSRS schedules, review logs, images, and audio (legacy <code>.json</code> backups can still be restored). Before replacing local data, CardSlate automatically writes a safety pre-restore snapshot.</p>
+    <h2>Optional Private iCloud Sync</h2>
+    <p>Private iCloud sync (<code>iCloud.com.cardpace.app</code>) is off by default. Enable it in <strong>Settings &amp; backups → Private iCloud sync</strong> and restart the app. Only your personal Apple Account private CloudKit database is used; images and audio stay on-device and transfer via portable <code>.zip</code> backups.</p>
+    <h2>Bluetooth Audio Padding &amp; Replay Shortcuts</h2>
+    <p>If Bluetooth earbuds clip the opening syllable of card audio, keep the <strong>400 ms silent lead-in</strong> toggle enabled in Settings. You can also adjust playback speed (<code>0.75×–1.35×</code>) and trigger replay via hardware keyboard shortcuts (<code>R</code> or <code>E</code> depending on your chosen preset). Legacy unsupported codecs display a clear notice with offline speech fallback.</p>
+    <h2>CardSlate Pro, Restore Purchases &amp; Family Sharing</h2>
+    <p><strong>CardSlate Pro</strong> is a one-time non-consumable purchase (<code>com.cardpace.pro.lifetime</code>) with Family Sharing enabled and zero subscriptions. Free forever features include the 3 demo decks, up to 2 custom decks, unlimited daily reviews, instant search, dark mode, statistics, widgets, portable backups, and 2 on-device AI extraction tries. To restore a previous purchase on a new device, open the CardSlate Pro unlock sheet and tap <strong>Restore Purchases</strong>.</p>
+    <footer><a href="index.html">Home</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; Contact: <a href="mailto:lql_studio@126.com">lql_studio@126.com</a></footer>
+  </main>
+</body>
+</html>
